@@ -1,2 +1,4 @@
 *.tar
 .DS_Store
+/report/*
+!/report/main.pdf

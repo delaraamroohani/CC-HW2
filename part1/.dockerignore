@@ -1,0 +1,4 @@
+secrets/
+*.tar
+*-layers/
+.git
