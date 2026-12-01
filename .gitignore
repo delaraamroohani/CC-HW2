@@ -4,3 +4,6 @@
 !/report/main.pdf
 /part1/secrets/leaky-layers
 /part1/secrets/safe-layers
+/part2/venv
+*__pycache__
+*.pytest_cache

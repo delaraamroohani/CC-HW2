@@ -1,0 +1,11 @@
+tests
+postman
+site
+tools
+.git
+.github
+.env
+.env.*
+__pycache__
+*.pyc
+*.md
