@@ -46,7 +46,7 @@ class Handler(BaseHTTPRequestHandler):
                 data = json.loads(raw.decode("utf-8"))
                 name = data["name"]
                 if not isinstance(name, str):
-                    raise ValueError
+                    raise TypeError("name must be a string")
                 ticket = join(self.queue_path, name)
             except (ValueError, KeyError, TypeError):
                 self._reply(400, "bad request")
