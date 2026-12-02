@@ -7,3 +7,7 @@
 /part2/venv
 *__pycache__
 *.pytest_cache
+*/.env
+*/.postman
+/part2/postman/*
+!/part2/postman/lab-queue.postman_collection.json
